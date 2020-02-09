@@ -1,3 +1,9 @@
+# Prerequisites 
+
+* A discord server (google how to set one up)
+
+# Setup
+
 Follow instructions here https://discordpy.readthedocs.io/en/latest/discord.html or instructions below
 
 1. Go to https://discordapp.com/developers/applications (if you don't have an account yet, you'll need to make one)

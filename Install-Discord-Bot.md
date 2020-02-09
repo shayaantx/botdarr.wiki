@@ -2,7 +2,7 @@ Follow instructions here https://discordpy.readthedocs.io/en/latest/discord.html
 
 1. Go to https://discordapp.com/developers/applications (if you don't have an account yet, you'll need to make one)
 1. Click "New Application"
-![](images/create-application.png)
+![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/create-application.png)
 1. After the application has been made, click "OAuth2"
 ![](images/oauth2-menu.png)
 1. Check the "bot" scope in the OAuth2 page

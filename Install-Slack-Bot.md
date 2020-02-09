@@ -1,6 +1,6 @@
 # Prerequisites 
 
-* Existing slack workspace
+* Existing slack workspace (google how to set one up)
 
 # Setup
 

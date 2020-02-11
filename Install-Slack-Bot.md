@@ -4,7 +4,9 @@
 
 # Setup
 
-Installing the slack bot has a few quirks. Since we use RTM (real time messaging api) we have to use the "bot" scope which is a legacy item in slack nowadays. So we make use of two slack tokens: the bot and user token. The bot token is mostly so we can achieve RTM functionality and the user token is needed to access message data that the RTM functionality doesn't expose (specifically looking up private/public channel messages)
+Installing the slack bot has a few quirks. Since we use RTM (real time messaging api) we have to use the "bot" scope which is a legacy item in slack nowadays. 
+
+We make use of two slack tokens: the bot and user token. The bot token is mostly so we can achieve RTM functionality and the user token is needed to access message data that the RTM functionality doesn't expose (specifically looking up private/public channel messages)
 
 Installing through slack is done through a custom url via slack apps.
 

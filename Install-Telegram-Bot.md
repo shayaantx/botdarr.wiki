@@ -25,6 +25,7 @@ So this setup goes through setting up telegram bot and private channel the bot c
 10. Next you have the option to add any members, you will be automatically added as an administrator. But here you can pick your bot as a user to add. Bot's can only be added as administrators, so telegram will force you to make the bot an admin. The bot only needs ability to post messages
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/telegram-bot-permissions.png)
 11. You're almost done, now we need to get the private channels id. Unfortunately there is nothing in there api that supports getting a private channel id via channel name without sending a message to the channel. So to get the channel id, type any message in telegram. Then right click the message->copy post link
+
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/telegram-get-channel-id.png)
 12. Paste the url somewhere, it should look like below. The channel id is between c/ and /post id (which in below example is 2)
 > https://t.me/c/1156742262/2

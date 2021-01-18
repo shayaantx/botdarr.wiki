@@ -8,6 +8,9 @@
     * I use this because image preview url functionality in synapse and various matrix clients is spotty and sometimes doesn't work.
 * The bot only supports password login with synapse servers atm.
 * The bot only supports http atm, if someone wants https, put in an issue, and I'll work on it.
+* The bot makes use of matrix long polling via the https://matrix.org/docs/spec/client_server/latest#get-matrix-client-r0-sync api.
+    * We only sync m.room.message events for the configured rooms, nothing else.
+* The bot can run against multiple rooms at once
 
 # Setup
 
@@ -28,8 +31,8 @@ insert into ratelimit_override values ('<user-id-here>', 0, 0);
 ```
 matrix-username=<username>
 matrix-password=<password>
-# actual room id, not room alias or room display name
-matrix-room=<room-id>
+# actual room id(s), not room alias or room display name
+matrix-room=<room-ids>
 matrix-home-server-url=<home-server-url>
 ```
 2. You can start botdarr and see your bot appear in the members list. You should be able to run commands now (botdarr is going to automatically join the channel if you invited the bot user to the channel)

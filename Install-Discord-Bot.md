@@ -26,4 +26,4 @@ Follow instructions here https://discordpy.readthedocs.io/en/latest/discord.html
 1. Take the link from step#6 and copy it into a browser. Once you do this, you will be able to authorize which discord server you want to add the bot to
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/authorize.png)
 1. Next on your discord you need to add the bot user to different text channels (the text channels here are used specified in the properties file in the "discord-channels" property)
-1. Once you've added the bot to a channel, then you can start botdar and see your bot appear in the members list.
+1. Once you've added the bot to a channel, then you can start botdarr and see your bot appear in the members list.

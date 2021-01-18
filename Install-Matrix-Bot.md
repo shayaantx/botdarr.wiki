@@ -28,9 +28,8 @@ insert into ratelimit_override values ('<user-id-here>', 0, 0);
 ```
 matrix-username=<username>
 matrix-password=<password>
+# actual room id, not room alias or room display name
 matrix-room=<room-id>
 matrix-home-server-url=<home-server-url>
 ```
-
-    * The room id is not the room alias or display name, but the actual id.
 2. You can start botdarr and see your bot appear in the members list. You should be able to run commands now (botdarr is going to automatically join the channel if you invited the bot user to the channel)

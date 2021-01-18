@@ -3,6 +3,12 @@
 * A matrix server (google how to set one up)
 * A matrix admin user (at very least a user who can create other users)
 
+# Important
+* Make sure you have some sort of purge script (i.e., https://github.com/imtbl/synapse-purge) that will purge the bots room since we use https://matrix.org/docs/spec/client_server/latest#get-matrix-media-r0-preview-url api pretty heavily for displaying images (which will cause the images to be stored on the server).
+* I use this because image preview url functionality in synapse and various matrix clients is spotty and sometimes doesn't work.
+* The bot only supports password login with synapse servers atm.
+* The bot only supports http atm, if someone wants https, put in an issue, and I'll work on it.
+
 # Setup
 
 1. Setting up a matrix bot is pretty simple, create a user/password in matrix (google how to do this)
@@ -10,6 +16,10 @@
 3. Get the room id (launch element web in the browser and navigate to the room and get the id from the url
 ```
 https://app.element.io/#/room/<room-id>
+```
+4. Turn off rate limiting for the bot user (otherwise you are going to get rate limited pretty quickly)
+```
+insert into ratelimit_override values ('<user-id-here>', 0, 0);
 ```
 
 # Configuration

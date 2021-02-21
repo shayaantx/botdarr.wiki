@@ -20,10 +20,10 @@ Installing through slack is done through a custom url via slack apps.
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/slack-add-legacy-bot.png)
 5. Once you've added the legacy bot scope, click the "OAuth & Permissions" under "Features" in the left side menu.
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/slack-oauth-menu.png)
-6. You should see "OAuth Access Token" and "Bot User OAuth Access Token" available for your workspace. Save both tokens (you will need them later to populate the properties: slack-bot-token, slack-user-token)
-7. Next we need to add additional scopes for the user token: channels:history, groups:history, reactions:read
+6. Next we need to add additional scopes for the user token: channels:history, groups:history, reactions:read
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/slack-oauth-scopes.png)
-8. Next we need to install the application, Under "Settings" click "Install app" or you can get there from Settings->Basic Information->Install App
+7. Next we need to install the application, Under "Settings" click "Install app" or you can get there from Settings->Basic Information->Install App
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/slack-install-app-to-workspace.png)
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/slack-install-app-confirm.png)
+8. You should see "OAuth Access Token" and "Bot User OAuth Access Token" available for your workspace. Save both tokens (you will need them later to populate the properties: slack-bot-token, slack-user-token)
 9. Once you've installed the app to your workspace, go to workspace, and pick the channel(s) you plan on configuring botdarr for and @ your bot in that channel (which will invite the bot to the channel). WITHOUT this step, botdarr will fail to send messages and receive messages.

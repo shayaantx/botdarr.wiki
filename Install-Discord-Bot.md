@@ -13,7 +13,7 @@ Follow instructions here https://discordpy.readthedocs.io/en/latest/discord.html
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/oauth2-menu.png)
 1. Check the "bot" scope in the OAuth2 page
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/oauth2-scope.png)
-1. Then check the following text permissions; Send Messages, Embed Links, Read Message History
+1. Then check the following text permissions; Send Messages, Embed Links, Read Message History, and Use Slash Commands
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/oauth2-permissions.png)
 1. Once you've selected permissions and scope, copy the url at the bottom of the scopes menu somewhere for now
 ![](https://raw.githubusercontent.com/shayaantx/botdarr/development/images/oauth2-scope-url.png)

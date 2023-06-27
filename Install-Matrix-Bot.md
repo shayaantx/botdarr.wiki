@@ -7,7 +7,7 @@
 * Make sure you have some sort of purge script (i.e., https://github.com/imtbl/synapse-purge) that will purge the bots room since we use https://matrix.org/docs/spec/client_server/latest#get-matrix-media-r0-preview-url api pretty heavily for displaying images (which will cause the images to be stored on the server).
     * I use this because image preview url functionality in synapse and various matrix clients is spotty and sometimes doesn't work.
 * The bot only supports password login with synapse servers atm.
-* The bot only supports http atm, if someone wants https, put in an issue, and I'll work on it.
+* The bot only supports https/http.
 * The bot makes use of matrix long polling via the https://matrix.org/docs/spec/client_server/latest#get-matrix-client-r0-sync api.
     * We only sync m.room.message events for the configured rooms, nothing else.
 * The bot can run against multiple rooms at once

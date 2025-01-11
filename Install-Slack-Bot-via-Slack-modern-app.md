@@ -6,7 +6,7 @@
 
 Installing this slack bot has a few quirks. We used to rely on RTM, but since the deprecation of classic apps, modern apps are preferred, and RTM is discouraged (probably even more limited). So now we rely on "Socket Mode" so we can avoid users having to expose a public redirect url to access the slack events API.
 
-We make use of two slack tokens: the bot and user token. The bot token is mostly so we can achieve RTM functionality and the user token is needed to access message data that the RTM functionality doesn't expose (specifically looking up private/public channel messages)
+We make use of two slack tokens: the bot and user token.
 
 Installing through slack is done through a custom url via slack apps.
 

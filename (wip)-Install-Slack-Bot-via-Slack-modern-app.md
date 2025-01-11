@@ -29,5 +29,5 @@ Installing through slack is done through a custom url via slack apps.
 - message.channels
 - reaction_added
 - reaction_removed
-10. TODO: configure slack tokens
+10. Configure slack tokens in botdarr (either in your docker setup or manually in config file)
 11. Once you've installed the app to your workspace, go to workspace, and pick the channel(s) you plan on configuring botdarr for and @ your bot in that channel (which will invite the bot to the channel). WITHOUT this step, botdarr will fail to send messages and receive messages.
